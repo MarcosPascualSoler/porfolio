@@ -44,6 +44,19 @@
       ],
       "url": "https://dilemamontyhall.streamlit.app",
       "imagen": "assets/REEMPLAZAR_MONTY_HALL.png"
-    }
+    },
+    {
+    "id": "calculadora_muestral",
+    "nombre": "Calculadora Muestral",
+    "categoria": "Estadística inferencial",
+    "descripcion": "Calcula el tamaño muestral necesario para diseñar estudios estadísticos según el nivel de confianza y el margen de error.",
+    "etiquetas": [
+        "Estadística",
+        "Muestreo",
+        "Investigación"
+    ],
+    "url": "https://calculadoramuestral-5e8tsby6kyfamqqrkxap6c.streamlit.app",
+    "imagen": "assets/calculadora_muestral.png"
+}
   ]
 }
