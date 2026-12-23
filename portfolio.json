@@ -1,0 +1,49 @@
+{
+  "nombre": "Marcos Pascual Soler",
+  "subtitulo": "Data Science · Estadística · Analítica",
+  "descripcion": "Un espacio para explorar los datos, comprender la incertidumbre y aprender mediante aplicaciones interactivas.",
+  "github": "REEMPLAZAR_URL_GITHUB",
+  "linkedin": "REEMPLAZAR_URL_LINKEDIN",
+  "logo": "assets/Logo_M.webp",
+  "proyectos": [
+    {
+      "id": "urbanmarket",
+      "nombre": "UrbanMarket",
+      "categoria": "Analítica de datos",
+      "descripcion": "Una aplicación para explorar el potencial de los datos en el análisis de mercado y la toma de decisiones.",
+      "etiquetas": [
+        "Datos",
+        "Análisis",
+        "Visualización"
+      ],
+      "url": "REEMPLAZAR_URL_URBANMARKET",
+      "imagen": "assets/REEMPLAZAR_URBANMARKET.png"
+    },
+    {
+      "id": "stevens",
+      "nombre": "Stevens Challenge",
+      "categoria": "Estadística interactiva",
+      "descripcion": "Un reto para aprender a identificar y clasificar las escalas de medición de las variables estadísticas.",
+      "etiquetas": [
+        "Estadística",
+        "Educación",
+        "Variables"
+      ],
+      "url": "REEMPLAZAR_URL_STEVENS",
+      "imagen": "assets/REEMPLAZAR_STEVENS.png"
+    },
+    {
+      "id": "monty",
+      "nombre": "El dilema de Monty Hall",
+      "categoria": "Probabilidad",
+      "descripcion": "Explora una paradoja clásica de la probabilidad y la intuición a través de una experiencia interactiva.",
+      "etiquetas": [
+        "Probabilidad",
+        "Simulación",
+        "Decisiones"
+      ],
+      "url": "REEMPLAZAR_URL_MONTY_HALL",
+      "imagen": "assets/REEMPLAZAR_MONTY_HALL.png"
+    }
+  ]
+}
