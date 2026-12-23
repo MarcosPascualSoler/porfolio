@@ -16,7 +16,7 @@
         "Análisis",
         "Visualización"
       ],
-      "url": "REEMPLAZAR_URL_URBANMARKET",
+      "url": "https://urbanmarket-predictor.streamlit.app",
       "imagen": "assets/REEMPLAZAR_URBANMARKET.png"
     },
     {
@@ -29,7 +29,7 @@
         "Educación",
         "Variables"
       ],
-      "url": "REEMPLAZAR_URL_STEVENS",
+      "url": "https://stevenschallenge.streamlit.app",
       "imagen": "assets/REEMPLAZAR_STEVENS.png"
     },
     {
@@ -42,7 +42,7 @@
         "Simulación",
         "Decisiones"
       ],
-      "url": "REEMPLAZAR_URL_MONTY_HALL",
+      "url": "https://dilemamontyhall.streamlit.app",
       "imagen": "assets/REEMPLAZAR_MONTY_HALL.png"
     }
   ]
