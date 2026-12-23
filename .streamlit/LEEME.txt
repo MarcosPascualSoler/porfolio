@@ -1,0 +1,13 @@
+Tu logotipo original ya está incluido: Logo_M.webp.
+
+En esta carpeta puedes colocar tus propios recursos gráficos (PNG, JPEG, WebP o GIF).
+
+Sugerencias:
+  logo.png          — tu logotipo, preferiblemente cuadrado.
+  urbanmarket.png   — captura de UrbanMarket.
+  stevens.png       — captura de Stevens Challenge.
+  monty.png         — captura de Monty Hall.
+
+Recomendación: miniaturas horizontales de 1200 x 650 píxeles aproximadamente, sin datos privados.
+Después cambia los campos "logo" e "imagen" en portfolio.json por las rutas correspondientes: assets/logo.png, etc.
+Si no añades imágenes, se muestran ilustraciones CSS originales que no representan información real.
