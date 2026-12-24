@@ -121,7 +121,7 @@ def render(data):
         </section>
         <section class="about" id="sobre-mi" aria-labelledby="about-title">
           <div class="about-mark" aria-hidden="true">{logo_html}</div>
-          <div class="about-text"><h2 id="about-title">Sobre mí</h2><p>Soy {name}. Este portfolio reúne mis aplicaciones relacionadas con la ciencia de datos, la estadística y el aprendizaje interactivo.</p>{social_html}</div>
+          <div class="about-text"><h2 id="about-title">Sobre mí</h2><p>Profesor de Análisis de datos e investigación de mercados. Este portfolio reúne mis aplicaciones relacionadas con la ciencia de datos, la estadística y el aprendizaje interactivo.</p>{social_html}</div>
         </section>
       </main>
       <footer><span>© {name}</span><a href="#inicio">Volver arriba ↑</a></footer>
