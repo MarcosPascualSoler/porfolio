@@ -58,6 +58,19 @@
     ],
     "url": "https://calculadoramuestral-5e8tsby6kyfamqqrkxap6c.streamlit.app",
     "imagen": "assets/calculadora_muestral.png"
+},
+    {
+    "id": "maquina_galton",
+    "nombre": "Máquina de Galton",
+    "categoria": "Probabilidad y simulación",
+    "descripcion": "Experimenta con el azar mediante una máquina de Galton interactiva y animada. Compara los resultados experimentales con la distribución binomial y su aproximación normal.",
+    "etiquetas": [
+        "Probabilidad",
+        "Distribución binomial",
+        "Simulación"
+    ],
+    "url": "https://maquinadegalton-mrc.streamlit.app/",
+    "imagen": "assets/maquina_galton.png"
 }
   ]
 }
