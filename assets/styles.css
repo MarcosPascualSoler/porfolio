@@ -82,6 +82,26 @@
 @media(max-width:680px){[data-testid="stMainBlockContainer"]{padding:1rem 1rem 1rem}.topbar{flex-wrap:wrap;padding-bottom:17px;gap:12px}.brand{font-size:13px}.topbar nav{gap:15px}.hero{grid-template-columns:1fr;padding:32px 0 18px;gap:0;min-height:0}.hero-graphic{min-height:215px}.orbit{width:185px;height:185px}.orbit-two{width:148px;height:148px}.core{width:104px;height:104px;border-radius:21px}.core span{font-size:35px}.core i{bottom:15px;right:15px}.point-one{top:calc(50% - 81px);left:calc(50% - 46px)}.point-two{top:calc(50% + 35px);left:calc(50% + 84px)}.point-three{top:calc(50% + 64px);left:calc(50% - 66px)}.label-one{top:15%;left:10%}.label-two{right:4%}.label-three{bottom:4%;left:16%}.hero-description{font-size:15px}.section-heading{align-items:flex-start;flex-direction:column;gap:4px}.project-grid{grid-template-columns:1fr}.visual{height:175px}.project-card:hover{transform:none}.about{margin-top:27px;padding:20px;gap:12px}.about-mark .monogram,.about-mark .brand-image{width:43px;height:43px;font-size:16px}.portfolio footer{flex-wrap:wrap}.eyebrow{font-size:10px}}
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}.portfolio *{animation:none!important;transition:none!important}}
 
+.portfolio h1 span {
+    background: linear-gradient(
+        110deg, #51DAFA, #B47CFF
+    );
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.primary-button {
+    background: linear-gradient(
+        110deg, #51DAFA, #B47CFF
+    );
+    color: #080F1C !important;
+}
+
+.eyebrow {
+    color: #50E0C3 !important;
+}
+
 /* Identidad visual: logo original circular. El archivo WebP no se modifica. */
 .portfolio .brand-image{border-radius:50%;border:1px solid #2e7185;background:#071328;object-fit:contain;flex-shrink:0;clip-path:circle(49.4%)}
 .hero-logo{position:relative;width:190px;height:190px;object-fit:contain;clip-path:circle(49.4%);border-radius:50%;filter:drop-shadow(0 0 24px #25c6f650)}
