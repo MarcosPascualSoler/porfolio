@@ -104,7 +104,7 @@ def render(data):
         <section class="hero" aria-labelledby="hero-title">
           <div class="hero-copy">
             <p class="eyebrow"><span class="signal" aria-hidden="true"></span>{esc(data["subtitulo"])}</p>
-            <h1 id="hero-title">Explorar datos.<br><span>Entender el mundo.</span></h1>
+            <h1 id="hero-title">Explorar datos.<br><span>Aprender experimentando.</span></h1>
             <p class="hero-description">{esc(data["descripcion"])}</p>
             <a class="primary-button" href="#proyectos">Ver mis proyectos <span aria-hidden="true">↓</span></a>
           </div>
